@@ -6,5 +6,6 @@ import kotlinx.serialization.Serializable
 data class Vacancy(
     val id: Int,
     val title: String,
-    val company: String
+    val company: String,
+    val location: String
 )

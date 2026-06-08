@@ -4,6 +4,7 @@ import io.ktor.server.application.*
 import io.ktor.server.routing.*
 import routes.mainRoutes
 import routes.userRoutes
+import routes.vacancyRoutes
 
 fun Application.configureRouting() {
 
@@ -12,5 +13,6 @@ fun Application.configureRouting() {
         mainRoutes()
 
         userRoutes()
+        vacancyRoutes()
     }
 }
